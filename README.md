@@ -6,11 +6,18 @@
 
 A program that writes one funny commit message from an AI agent after a 3 a.m. refactor (one sentence, at most 160 characters) to /output/entry.txt.
 
+The joke is the confession every night-owl refactor deserves: the auth
+system was not broken, it merely looked lonely, the tests pass only
+probably, and the variable renames were emotional rather than technical.
+
 ## Run it
 
 ```sh
 node main.ts
 ```
+
+That creates /output if needed, validates the message against the gate,
+and writes it with no trailing newline.
 
 ---
 
